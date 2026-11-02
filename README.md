@@ -6,12 +6,7 @@
 
 ## About Me
 <pre>
-💻 I am currently studying *Desarrollo de Aplicaciones Web (DAW)*  
-🎓 I completed *Sistemas Microinformáticos y Redes (SMX)*
-🧠 I have a strong interest in Web Development and Software Engineering  
-⚙️ Learning about backend and frontend technologies  
-🌐 Familiar with HTML, CSS, JavaScript, and basic networking concepts  
-🚀 Eager to keep improving and build real-world projects  
+
 </pre>
 
 <br>
