@@ -1,13 +1,8 @@
-<h1>Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">, I'm Sergio Alonso</h1>
+<h1>I'm Sergio Alonso Rojals 😊</h1>
 
 ![GitHub followers](https://img.shields.io/github/followers/sergio0al?style=social) <!--![GitHub User's stars](https://img.shields.io/github/stars/sergio0al?style=social)--> <img src="https://komarev.com/ghpvc/?username=sergio0al" alt="sergio0al" />
 
 <br>
-
-## About Me
-<pre>
-
-</pre>
 
 <br>
 <br>
